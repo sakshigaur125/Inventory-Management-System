@@ -38,15 +38,16 @@ This system helps track:
 
 1. **Library-Resource-Acquisition-and-Planning-System**  
    Contains database creation, table structure, and data insertion queries.
-   [View Main SQL File](./assets/Library-Resource-Acquisition-and-Planning-System.sql)
+   [Main SQL Script](./Library-Resource-Acquisition-and-Planning-System.sql)
 
 2. **Analysis_Queries**  
    Contains SQL queries used for analysis, reporting, and data retrieval.
-   [View Analysis_Queries File](./assets/Analysis_Queries.sql)
+   [Analysis Queries](./Analysis_Queries.sql)
 
 3. **Database-schema-Diagram**  
    Contains the relationship diagram showing tables and their connections.
-   [Open Schema Diagram](./assets/Database-schema-Diagram.pdf)
+   [Database Schema Diagram](./Database-schema-Diagram.pdf)
+
 
 ## What was learned
 
